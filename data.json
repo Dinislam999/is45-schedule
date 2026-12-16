@@ -5,92 +5,6 @@
     "type": "denominator"
   },
   "days": {
-    "2026-12-15": {
-      "weekday": 2,
-      "name": "Вторник",
-      "week_type": "denominator",
-      "has_changes": false,
-      "pairs": [
-        {
-          "n": 3,
-          "start": "13:20",
-          "end": "14:50",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.03.02 Управление проектами",
-              "teacher": "Байдина Ю.А",
-              "room": "ДОТ",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.03.02 Управление проектами",
-              "teacher": "Панасюк А.Д.",
-              "room": "ДОТ",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 4,
-          "start": "15:05",
-          "end": "16:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "УП 05 Учебная практика",
-              "teacher": "Васильченко М.О. / Юров А.А.",
-              "room": "",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 5,
-          "start": "17:05",
-          "end": "18:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "Иностранный язык",
-              "teacher": "Зубковская А.Е.",
-              "room": "ДОТ",
-              "subgroup": null
-            },
-            {
-              "subject": "Иностранный язык",
-              "teacher": "Загородних Е.С.",
-              "room": "ДОТ",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 6,
-          "start": "18:45",
-          "end": "19:55",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.09.03 Обеспечение безопасности веб-приложений",
-              "teacher": "Кувшинова В.А.",
-              "room": "ДОТ",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.09.03 Обеспечение безопасности веб-приложений",
-              "teacher": "Гудкова А.Л.",
-              "room": "ДОТ",
-              "subgroup": null
-            }
-          ]
-        }
-      ]
-    },
     "2026-12-16": {
       "weekday": 3,
       "name": "Среда",
@@ -1015,7 +929,93 @@
           ]
         }
       ]
+    },
+    "2026-12-31": {
+      "weekday": 4,
+      "name": "Четверг",
+      "week_type": "denominator",
+      "has_changes": false,
+      "pairs": [
+        {
+          "n": 3,
+          "start": "13:20",
+          "end": "14:50",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.03.02 Управление проектами",
+              "teacher": "Панасюк А.Д.",
+              "room": "Б309",
+              "subgroup": "п/гр2"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "start": "15:05",
+          "end": "16:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.05.02 Разработка кода ИС КП",
+              "teacher": "Васильенко М.О.",
+              "room": "Б407",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.05.02 Разработка кода ИС КП",
+              "teacher": "Панасюк А.Д.",
+              "room": "Б406",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "start": "17:05",
+          "end": "18:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.05.03 Тестирование ИС",
+              "teacher": "Вакансия",
+              "room": "Б407",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.05.03 Тестирование ИС",
+              "teacher": "Юров А.А.",
+              "room": "Б407",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "start": "18:45",
+          "end": "19:55",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.05.03 Тестирование ИС",
+              "teacher": "Вакансия",
+              "room": "Б407",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.05.03 Тестирование ИС",
+              "teacher": "Юров А.А.",
+              "room": "Б407",
+              "subgroup": null
+            }
+          ]
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-16T13:19:02.113Z"
+  "generated_at": "2026-12-16T21:55:36.729Z"
 }

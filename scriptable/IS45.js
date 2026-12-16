@@ -297,7 +297,7 @@ function buildMedium(data, now) {
     const lines = allLines[i];
     const row = list.addStack();
     row.layoutHorizontally();
-    row.topAlignItems();
+    row.topAlignContent();
     row.spacing = 4;
 
     const left = row.addStack();
@@ -489,7 +489,7 @@ function addDayList(root, pairs, fontSize) {
     const lines = pairLines(p);
     const row = list.addStack();
     row.layoutHorizontally();
-    row.topAlignItems();
+    row.topAlignContent();
     row.spacing = 6;
 
     const left = row.addStack();

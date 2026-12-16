@@ -4,7 +4,7 @@
 // ВАЖНО: после создания репозитория на GitHub замените GITHUB_USERNAME
 // на свой логин (например, "dinislam"), чтобы DATA_URL стал рабочим.
 
-const GITHUB_USERNAME = "GITHUB_USERNAME";
+const GITHUB_USERNAME = "Dinislam999";
 const DATA_URL = `https://raw.githubusercontent.com/${GITHUB_USERNAME}/is45-schedule/main/data.json`;
 const CACHE_FILE = "is45-schedule-cache.json";
 const REFRESH_MINUTES = 15;

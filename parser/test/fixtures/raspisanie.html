@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset=UTF-8>
+    <meta http-equiv=X-UA-Compatible content="IE=edge"> 
+    <meta name=description content="">
+    <meta http-equiv=cleartype content=on>
+	<title>Расписание </title>
+
+    <link type=text/css rel=stylesheet href="https://sites.edu.yar.ru/versions/v3/templates/shared_styles/css/admin-tools.css?bust=1793375886"><link type=text/css rel=stylesheet href="https://sites.edu.yar.ru/versions/v3/templates/shared_styles/css/flex-content.css?bust=1793375886"><link type=text/css rel=stylesheet href="https://sites.edu.yar.ru/versions/v3/templates/shared_styles/css/accessibility_panel.css?bust=1793375886"><link type=text/css rel=stylesheet href="https://ygk.edu.yar.ru//bootstrap.css?h=14880b0d?bust=1793375886"><link type=text/css rel=stylesheet href="https://ygk.edu.yar.ru//personal.css?h=c749aac9?bust=1793375886">
+
+    <link type=text/css rel=stylesheet href="https://ygk.edu.yar.ru/templates/personal.bak/css/normalize.css">
+    <link type=text/css rel=stylesheet href="https://ygk.edu.yar.ru/templates/personal.bak/css/style.css">
+    <script type=text/javascript>var require = {"paths":{"react":"../vendor/react.production.min","react-dom":"../vendor/react-dom.production.min","css":"../vendor/css.min"},"shim":[],"urlArgs":"bust=1793375886","baseUrl":"https://sites.edu.yar.ru/versions/v3/site/js"}; 
+var config = {"basePath":"https://ygk.edu.yar.ru/","systemPath":"https://sites.edu.yar.ru/versions/v3/application"};</script>
+    <script type=text/javascript src="https://sites.edu.yar.ru/versions/v3/site/js/../vendor/require.min.js?bust=1793375886"> </script><script type=text/javascript src="https://sites.edu.yar.ru/versions/v3/site/js/admin-tools.js?bust=1793375886"> </script><script type=text/javascript src="https://sites.edu.yar.ru/versions/v3/site/js/watch.js?bust=1793375886"> </script><script type=text/javascript src="https://sites.edu.yar.ru/versions/v3/site/js/autocomplete.js?bust=1793375886"> </script><script type=text/javascript src="https://sites.edu.yar.ru/versions/v3/site/js/lazyload.js?bust=1793375886"> </script><script type=text/javascript src="https://sites.edu.yar.ru/versions/v3/site/js/accessibility_panel.js?bust=1793375886"> </script><script type=text/javascript src="https://sites.edu.yar.ru/versions/v3/site/js/linkclick.js?bust=1793375886"> </script><script type=text/javascript src="https://ygk.edu.yar.ru//FeedBack.js?h=7d78c256?bust=1793375886"> </script><script type=text/javascript src="https://ygk.edu.yar.ru//bootstrap.js?h=849e6db1?bust=1793375886"> </script><script type=text/javascript src="https://ygk.edu.yar.ru//FindAndAdd.js?h=d41d8cd9?bust=1793375886"> </script>   
+
+   <script type=text/javascript>
+//  
+   	window.onload = function () {
+		requirejs(['autosize'],function(autosize){
+        	autosize('autosize', 110);
+    	});
+    }
+// 
+
+   </script>
+</head>
+<body class="red">
+	<div class=container>
+		<div class=header>
+			<div class=header-content>
+				<hgroup>
+					<h2></h2>
+					<h1> Государственное профессиональное образовательное учреждение Ярославской области Ярославский градостроительный колледж</h1>
+				</hgroup>
+
+		        <div class=share><div class=yashare-auto-init data-yashareL10n=ru data-yashareType=none data-yashareQuickServices=facebook,vkontakte,gplus,twitter,lj></div></div>
+
+				<form class=search method=post action="https://ygk.edu.yar.ru//search.html" onsubmit="window.location.href = this.action+'?q='+encodeURIComponent(this.q.value); return false;">
+					<input type=text placeholder=Найти name=q><button type=submit><span>Найти</span></button>
+				</form>
+			</div>
+	
+			<div class=main-links>
+				<!-- menu?minlevel=0&maxlevel=0&class=main-links&filter=maxweight, 0.0132sec --> <ul class="main-links">  </ul>
+			</div>
+		</div>
+		<div class=content>
+		<aside data-component="codeblocks?type=2" data-module=codeblocks><!-- sitemap?, 0.03sec --><!-- codeblocks?type=1, 0.0315sec --> <!--<p>  <ul id="sortable">   <li> <a href="https://ygk.edu.yar.ru/index.html">Главная страница</a> </li>   <li> <a href="https://ygk.edu.yar.ru/news.html">Новости</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kontakti.html">Контакты и реквизиты</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Сведения об образовательной организации</a> <ul>  <li class="folder"> <a href="https://ygk.edu.yar.ru/0">новый раздел</a>  </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/osnovnie_svedeniya/history.html">Основные сведения</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/osnovnie_svedeniya/history.html">Основные сведения</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/osnovnie_svedeniya">Виртуальная экскурсия по колледжу</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Структура и органы управления образовательной организацией</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/struktura_i_organi_upravleniya_obrazovatelnoy_organizatsiey/struktura.html">Структура и органы управления образовательной организацией</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/struktura_i_organi_upravleniya_obrazovatelnoy_organizatsiey/nablyudatelniy_sovet.html">Наблюдательный совет</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Документы</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otkritost_i_dostupnost/otkritost_i_dostupnost.html">Открытость и доступность</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/obrazovanie.html">Образование</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/obrazovatelnie_standarti.html">Образовательные стандарты и требования</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/rukovodstvo.html">Руководство</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/pedagogicheskiy_sostav.html">Педагогический состав</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/materialno_tehnicheskaya_baza.html">Материально-техническое обеспечение и оснащённость образовательного процесса. Доступная среда</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/stipendii_i_inie_vidi_materialnoy_podderzhki.html">Стипендии и меры поддержки обучающихся</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/platnie_obrazovatelnie_uslugi.html">Платные образовательные услуги</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/finansovo_hozyaystvennaya_deyatelnost.html">Финансово-хозяйственная деятельность</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/vakantnie_mesta.html">Вакантные места для приема (перевода) обучающихся</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/mezhdunarodnoe_sotrudnichestvo.html">Международное сотрудничество</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/stolovaya.html">Организация питания в образовательной организации</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_o_kolledzhe.html">Отзывы о колледже</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_o_kolledzhe.html">Отзывы о колледже</a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_rabotodateley.html">Отзывы работодателей </a> </li>   <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_i_rekomendatsii_obshchestvennih_i_gosudarstvennih_organizatsiy.html">Отзывы и рекомендации общественных и государственных организаций </a> </li>  </ul> </li>   </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/professionalitet.html">Профессионалитет</a> </li>   <li> <a href="https://ygk.edu.yar.ru/nastavnichestvo.html">Наставничество</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Учебно-производственный комплекс</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/uchebno-proizvodstvennie_ko_34.html">Учебно-производственные комплексы</a> </li>   <li> <a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/turfirma_grad.html"> Учебно-производственная туристская фирма «ГРАД»</a> </li>   <li> <a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/uchebno-proizvodstvenniy_ko_58.html"> Учебно-производственный комплекс «Дизайн-студия «ЛеГрад»</a> </li>   <li> <a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/uchebno-proizvodstvenniy_ko_42.html">Учебно-производственный комплекс &quot;ГрадАйТи&quot;</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/abiturientam.html">Поступающим</a> </li>   <li> <a href="https://ygk.edu.yar.ru/raspisanie.html">Расписание </a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Отделения</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/otdeleniya/otdeleniya.html">Отделения</a> </li>   <li> <a href="https://ygk.edu.yar.ru/otdeleniya/arhitekturi_i_reklami.html">Архитектуры и рекламы</a> </li>   <li> <a href="https://ygk.edu.yar.ru/otdeleniya/informatsionnih_tehnologiy.html">Информационных технологий</a> </li>   <li> <a href="https://ygk.edu.yar.ru/otdeleniya/montazhno_mehanicheskoe.html">Эксплуатации инженерных систем и землеустройства</a> </li>   <li> <a href="https://ygk.edu.yar.ru/otdeleniya/stroitelnoe.html">Строительное </a> </li>   <li> <a href="https://ygk.edu.yar.ru/otdeleniya/ekonomiki_i_prava.html">Управления и туризма</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Заочное обучение</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/zaochnoe_otdelenie/zaochnoe_otdelenie.html">Заочное обучение</a> </li>   <li> <a href="https://ygk.edu.yar.ru/zaochnoe_otdelenie/abiturientam.html">Поступающим</a> </li>   <li> <a href="https://ygk.edu.yar.ru/zaochnoe_otdelenie/novosti_zaochnogo_otdeleniya.html">Новости заочного отделения</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/kafedri/kafedri.html">Кафедры</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedri.html">Кафедры</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_informatsionnih_tehnologiy.html">Кафедра информационных технологий</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/kafedra_obshcheobrazovatelnih_distsiplin.html">Кафедра общеобразовательных дисциплин</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/kafedra_obshcheobrazovatelnih_distsiplin.html">Кафедра общеобразовательных дисциплин</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/matematicheskiy_klub_integral.html">Математический клуб &quot;Интеграл&quot;</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/ekologicheskiy_klub_ekograd.html">Экологический клуб &quot;Экоград&quot;</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_fizicheskogo_vospit/kafedra_fizicheskogo_vospitaniya.html">Кафедра физического воспитания</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_fizicheskogo_vospit/kafedra_fizicheskogo_vospitaniya.html">Кафедра физического воспитания</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Спортивный клуб</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_fizicheskogo_vospit/sportivniy_klub/sportivniy_klub.html">Спортивный клуб</a> </li>  </ul> </li>   </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_spetsialnih_stroitelnih_distsiplin.html">Кафедра специальных строительных дисциплин</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra__russkogo_yazika_i_literaturi.html">Кафедра  русского языка и литературы</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_menedzhmenta__turizma_i_inostrannih_yazikov.html">Кафедра менеджмента, туризма и иностранных языков</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_reklami.html">Кафедра рекламы</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_upravleniya_kachestvom_i_gradostroitelnoy_deyatelnosti.html">Кафедра градостроительной деятельности и управления многоквартирными домами</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_inzhenernih_setey_i_bezopasnosti_zhiznedeyatelnosti.html">Кафедра инженерных сетей и безопасности жизнедеятельности</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_arhitekturi.html">Кафедра архитектуры</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_sotsialno_gumanitarnih_distsiplin_i_prava.html">Кафедра социально-гуманитарных дисциплин и права</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_ekonomicheskih_dist_57.html">Кафедра экономических дисциплин и бухгалтерского учета</a> </li>   <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedra_zheleznodorozhnih_d_36.html">Кафедра юридических дисциплин</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/ob_organizatsii_otdiha_dete_47.html">Детский лагерь &quot;ТехникУМ&quot;</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/ns.html">нс</a> </li>   <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/ob_organizatsii_otdiha_dete_47.html">Об организации отдыха детей и их оздоровления</a> </li>   <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/deyatelnost.html">Деятельность</a> </li>   <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/materialno-tehnicheskoe_obe_98.html">Материально-техническое обеспечение и оснащенность организации отдыха детей и их оздоровления</a> </li>   <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/uslugi__v_tom_chisle_platni_91.html">Услуги, в том числе платные, предоставляемые организации отдыха детей и их оздоровления</a> </li>   <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/dostupnaya_sreda.html">Доступная среда</a> </li>   <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/inaya_informatsiya.html">Иная информация</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Проектная и инновационная деятельность</a> <ul>  <li class="folder"> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/innovatsionnaya_deyatelnost.html"> Сетевая модель непрерывного технологического образования</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/innovatsionnaya_deyatelnost.html">Инновационная деятельность</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/dokumenti.html">Документы</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/organizatsii_soispolniteli_proekta.html">Организации-соисполнители проекта</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/otchet.html">Отчет</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/meropriyatiya.html">Мероприятия</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/materiali.html">Материалы</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/kontakti.html">Контакты</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/regionalnaya_ploshchadka_setevogo_vzaimodeystviya.html">Региональная площадка сетевого взаимодействия Ярославской области</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/rasprostranenie_opita_po_razrabotke_i_realizatsii_dopolnitelnih_obshcheobrazovatelnih_programm_detey_v_raznih_formah.html">Базовая площадка ГАУ ДПО ЯО «Институт развития образования»</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/rasprostranenie_opita_po_razrabotke_i_realizatsii_dopolnitelnih_obshcheobrazovatelnih_programm_detey_v_raznih_formah.html">Распространение опыта по разработке и реализации дополнительных общеобразовательных программ детей в разных формах</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/organizatsionno_metodicheskoe_obespechenie_deyatelnosti_setevih_ob_edineniy__sozdavaemih_v_yao.html">Организационно-методическое обеспечение деятельности сетевых объединений, создаваемых в ЯО</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/organizatsionno-metodiches_106.html">Организационно-методическое сопровождение педагогических кадров ПОО к участию в конкурсном движении</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/1.html">1</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">СМК</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/smk.html">СМК</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/struktura_smk.html">Структура СМК</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/missiya__videnie_i_politika.html">Миссия, видение и политика</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/tseli_v_oblasti_kachestva.html">Цели в области качества</a> </li>   <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/smk__nagradi.html">СМК. Награды</a> </li>  </ul> </li>   </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/psihologicheskoe_soprovozhdenie/psihologicheskoe_soprovozhdenie.html">Психологическое сопровождение</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/psihologicheskoe_soprovozhdenie/psihologicheskoe_soprovozhdenie.html">Психологическое сопровождение</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/smi_o_kolledzhe.html">СМИ о колледже</a> </li>   <li> <a href="https://ygk.edu.yar.ru/obuchenie_v_distantsionnom__34.html">Обучение с применением дистанционных технологий</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Центр развития карьеры</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/tsentr_razvitiya_kareri/tsentr_dokolledzhnoy_i_professionalnoy_podgotovki.html">Профессиональное обучение и дополнительное образование</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Трудоустройство</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/trudoustroystvo/trudoustroystvo.html">Трудоустройство</a> </li>   <li> <a href="https://ygk.edu.yar.ru/trudoustroystvo/vakansii.html">Вакансии</a> </li>   <li> <a href="https://ygk.edu.yar.ru/trudoustroystvo/krugliy_stol.html">Круглый стол</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Детский технопарк &quot;Кванториум&quot;</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/dopolnitelnoe_obrazovanie.html">Дополнительное образование</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/detskiy_tehnopark_kvantorium/detskiy_tehnopark_kvantorium.html">Детский технопарк &quot;Кванториум&quot;</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/detskiy_tehnopark_kvantorium/detskiy_tehnopark_kvantorium.html">Детский технопарк &quot;Кванториум&quot;</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Мобильный технопарк &quot;Кванториум&quot;</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/mobilniy_tehnopark_kvantorium/mob_kvant_main.html">Мобильный технопарк &quot;Кванториум&quot;</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie">Виртуальная экскурсия по &quot;Кванториуму&quot;</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Библиотека</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/biblioteka/biblioteka.html">Библиотека</a> </li>   <li> <a href="https://ygk.edu.yar.ru/biblioteka/grafik_raboti.html">График работы</a> </li>   <li> <a href="https://ygk.edu.yar.ru/biblioteka/kalendar_pamyatnih_dat.html">Календарь памятных дат</a> </li>   <li> <a href="https://ygk.edu.yar.ru/biblioteka/katalogi_obespechennosti_po_spetsialnostyam.html">Каталоги обеспеченности по специальностям</a> </li>   <li> <a href="https://ygk.edu.yar.ru/biblioteka/novie_postupleniya.html">Новые поступления</a> </li>   <li> <a href="https://ygk.edu.yar.ru/biblioteka/pravila_polzovaniya_bibliotekoy.html">Правила пользования библиотекой </a> </li>   <li> <a href="https://ygk.edu.yar.ru/biblioteka/polozheniya_o_biblioteke.html">Положения о библиотеке </a> </li>   <li> <a href="https://ygk.edu.yar.ru/biblioteka">Электронный каталог</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/prakticheskoe_obuchenie.html">Практическое обучение</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/dopolnitelnie_uslugi.html">Другие структурные подразделения</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/dopolnitelnie_uslugi.html">Дополнительные услуги</a> </li>   <li> <a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/informatizatsionniy_tsentr.html">Отдел информационных технологий</a> </li>   <li> <a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/predreysovie_meditsinskie_osmotri.html">Здравпункт</a> </li>   <li> <a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/obshchezhitie.html">Общежитие</a> </li>   <li> <a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/otdel_zakupok.html">Отдел финансового, правового и кадрового обеспечения</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Ресурсные центры</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/resursnie_tsentri/resursnie_tsentri.html">Ресурсные центры</a> </li>   <li> <a href="https://ygk.edu.yar.ru/resursnie_tsentri/knauf.html">Ресурсный центр КНАУФ</a> </li>   <li> <a href="https://ygk.edu.yar.ru/resursnie_tsentri/geodesiya.html">Ресурсный центр (геодезия)</a> </li>   <li> <a href="https://ygk.edu.yar.ru/resursnie_tsentri/mftspk.html">МФЦПК</a> </li>  </ul> </li>   <li class="folder"> <a href="https://ygk.edu.yar.ru/appeals/index.html">Обращения граждан</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/appeals/index.html">Нормативные правовые акты</a> </li>   <li> <a href="https://ygk.edu.yar.ru/appeals/personal.html">Личный прием граждан</a> </li>   <li> <a href="https://ygk.edu.yar.ru/appeals/appeals.html">Обращения на сайт</a> </li>   <li> <a href="https://ygk.edu.yar.ru/appeals/written.html">Письменные обращения</a> </li>   <li> <a href="https://ygk.edu.yar.ru/appeals/info.html">Информация о рассмотрении обращений</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/obr_kredit.html">Образовательный кредит</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsionniy_stend.html">Информационный стенд</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsionniy_stend.html">Информационный стенд</a> </li>   <li> <a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsiya_dlya_roditeley.html">Информация для родителей</a> </li>  <li class="folder"> <a href="https://ygk.edu.yar.ru/0">Информационная безопасность</a> <ul>   <li> <a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsionnaya_bezopasnost/normativnoe_regulirovanie.html">Нормативное регулирование</a> </li>  </ul> </li>    <li> <a href="https://ygk.edu.yar.ru/informatsionniy_stend/vnimanie__zdorove.html">«ВНИМАНИЕ, ЗДОРОВЬЕ»</a> </li>  </ul> </li>   </ul></p>
+-->
+<style type="text/css">hgroup h1{display:none;}
+html{font-family:Segoe UI;}
+body{background-color:#F3F3F3;
+
+background-image:url("/template/bg.jpg");
+background-attachment:fixed;
+background-repeat: no-repeat;
+background-position:top center;
+}
+.copyright{background:#ff9138;}	
+.container{width:1280px;margin:0 auto;background-color:white}
+aside section{border-top: 0px dashed #000;}
+aside {margin:-2px 0px 0 0px}
+article{padding:10px;}
+/*head_acticle*/
+article:nth-child(4){background-color:orange}
+/*head_acticle*/
+a{text-decoration:none}	
+li .sub_menu{display:none;}
+.active .sub_menu{display:inline;font-weight:normal}
+.sub_menu .active .sub_menu1{display:inline;font-weight:normal}
+.sub_menu .sub_menu1{display:none;}
+
+.tree_menu {margin:0;}
+nav ul a{text-decoration: none; 
+color: #34495e !important;
+font-style:normal}
+.tree_menu li{
+  
+  background: #f6f6f6; 
+  color: #000; 
+  border-bottom: 1px solid #ccc; }
+ul .erste{display:none;}		
+.main-links{display:none;}			
+hgroup{
+   background-image:url(/template/header_01.jpg);
+   background-repeat:no-repeat;
+   background-color:#7DA4C5;
+   height:220px;
+}
+.content{/*box-shadow:0px 1px 5px*/background-color:#ffffff; }
+.header{background:none}	
+.main-links{width:1280px;margin:0 auto}			
+#header
+{
+   background-image:url(images/template/header_01.jpg);
+   background-repeat:no-repeat;
+   background-color:#7DA4C5;
+   height:220px;
+
+}
+#header h2
+{
+   display:none;
+}
+#header ul
+{
+   display:none;
+}
+section nav{width:250px;padding-bottom:15px}
+section header{
+font-family: "wf_SegoeUILight", "wf_SegoeUI", "Segoe UI Light", "Segoe WP Light", "Segoe UI", "Segoe", "Segoe WP", "Tahoma", "Verdana", "Arial", "sans-serif";
+/*font-family:sans-serif;font-size:20px;*/
+font-weight: normal;
+font-size: 1.55em;
+line-height: 1;
+
+}
+.news_item h3
+{
+color: #0072c6;
+font-family: "wf_SegoeUILight", "wf_SegoeUI", "Segoe UI Light", "Segoe WP Light", "Segoe UI", "Segoe", "Segoe WP", "Tahoma", "Verdana", "Arial", "sans-serif";
+font-weight: normal;
+
+}
+footer{height:auto;}
+
+
+/*pages*/
+
+/*mobile test*/
+@media screen and (min-width: 0px) and (max-width: 480px) {
+.container{width:100%;}
+.header-content{width:auto;}
+nav{float:none;width:100%}
+.content{width:100%}
+aside{float:none;width:100%}
+section nav{width:100%}
+hgroup{height:140px;background-size:100%;}
+div.__blind__{display:none;}
+footer .copyright p{width:auto}
+.footer-content{width:100%}
+.search{display:none;}
+hgroup h1{
+font-family:Arial;
+display:block;
+font-size: 16px;
+margin-top: 10%;
+text-align: right;}
+
+}
+</style>
+<nav>
+<ul class="tree_menu">
+	<li><strong><a class="m1" href="https://ygk.edu.yar.ru/?with_template=blind">Версия для слабовидящих</a></strong></li>
+	<!--<li><a class="m1" href="https://ygk.edu.yar.ru/obuchenie_v_distantsionnom__34.html">Обучение с применением дистанционных технологий</a></li>
+	<li><a href="https://ygk.edu.yar.ru/resources/tour/">Виртуальная экскурсия по колледжу</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/detskiy_tehnopark_kvantorium/detskiy_tehnopark_kvantorium.html">Детский технопарк &quot;Кванториум&quot;</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/resources/excursion.html">Виртуальная экскурсия по&nbsp;&quot;Кванториуму&quot;</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/mobilniy_tehnopark_kvantorium/mob_kvant_main.html">Мобильный технопарк &quot;Кванториум&quot;</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/raspisanie.html">Расписание</a></li>
+	<!--<li><a class="m1" href="https://ygk.edu.yar.ru/timetable/rasp_first.doc">Замены: Первая смена</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/timetable/rasp_second.doc">Замены: Вторая смена</a></li>
+	--><!--<li><a class="m1" href="https://menu.sttec.yar.ru/timetable/rasp_first.html">Замены: Первая смена</a></li>
+	<li><a class="m1" href="https://menu.sttec.yar.ru/timetable/rasp_second.html">Замены: Вторая смена</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru//grafik_dopolnitelnih_zanyatiy.html">График дополнительных занятий</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/abiturientam.html">Поступающим</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/osnovnie_svedeniya/kontakti.html">Контакты</a></li>
+	<li><a class="m1" href="https://edu.sttec.yar.ru" target="blank">Виртуальная обучающая среда 3KL</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru/informatsionniy_stend.html">Информационный стенд</a></li>
+	<li><a class="m1" href="http://персональныеданные.дети/" target="blank">Персональныеданные.дети</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru//pages/about/kontakt/telefoni_ekstrennih_sluzhb.docx" target="blank">Телефоны экстренных служб</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru//ege_2020.html">ЕГЭ 2026</a></li>
+	<li><a class="m1" href="https://ygk.edu.yar.ru//goryachaya_liniya_po_voprosam_provedeniya_sotsialno_psihologicheskogo_testirovaniya_obuchayushchihsya.html">&laquo;Горячая линия&raquo; по вопросам проведения социально-психологического тестирования обучающихся</a></li>-->
+</ul>
+</nav>
+
+<p style="text-align:center"><a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/detskiy_tehnopark_kvantorium/detskiy_tehnopark_kvantorium.html" target="_blank"><img alt="Детский технопарк &quot;Кванториум&quot;" src="https://ygk.edu.yar.ru/template/kvantorium.jpg" style="height:152px; width:200px" /></a></p>
+
+<p><a href="https://www.edu.yar.ru/safety/hot_line.html" target="_blank"><img alt="Баннер Сообщить о противоправном контенте" src="https://www.edu.yar.ru/safety/images/banner_content.png" style="height:75px; width:250px" /></a></p>
+
+<p><a href="https://shpb.edu.yar.ru/"><img alt="" src="https://shpb.edu.yar.ru/about/image3_w240_h120.png" style="height:120px; width:250px" /></a></p>
+  <p><a href="https://telefon-doveria.ru/"><img alt="" src="https://ygk.edu.yar.ru/aktualizirovanniy_banner.jpg" style="height:128px; width:250px" /></a><a href="https://professionals.resurs-yar.ru"><img alt="" src="https://ygk.edu.yar.ru/prilozhenie_1.jpeg" style="height:87px; width:250px" /></a></p>
+
+<p><a href="https://ygk.edu.yar.ru/pages/main/feyki_i_sposobi_protivodeystviya_im.pptx"><img alt="" src="https://ygk.edu.yar.ru/feyki_i_sposobi_protivodeystviya_im.jpg" style="height:141px; width:250px" /></a><a href="https://razgovor.edsoo.ru/"><img alt="" src="https://ygk.edu.yar.ru/razgovori.jpg" style="height:143px; width:250px" /></a></p>
+
+<p><img alt="" src="https://ygk.edu.yar.ru/portal_gossluzhbi.png" style="height:292px; width:250px" /></p>
+
+<p>&nbsp;</p>
+ </aside>
+
+		<nav>
+			<!-- treemenu?other=on&minlevel=0&maxlevel=0&weight=0, 0.0199sec -->  <ul class="tree_menu " id="">  <li class="first "> <a href="https://ygk.edu.yar.ru/index.html" class="m0">Главная страница</a>     </li>       <li> <a href="https://ygk.edu.yar.ru/news.html" class="m1">Новости</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/kontakti.html" class="m2">Контакты и реквизиты</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/osnovnie_svedeniya/history.html" class="m3">Сведения об образовательной организации</a>   <ul class="sub_menu">  <li class="erste "><a href="0">новый раздел</a>    </li>         <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/osnovnie_svedeniya/history.html">Основные сведения</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/osnovnie_svedeniya/history.html">Основные сведения</a>    </li>      <li class="letzte "><a href="https://ygk.edu.yar.ru/resources/tour/">Виртуальная экскурсия по колледжу</a>    </li>      </ul>  </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/struktura_i_organi_upravleniya_obrazovatelnoy_organizatsiey/struktura.html">Структура и органы управления образовательной организацией</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/struktura_i_organi_upravleniya_obrazovatelnoy_organizatsiey/struktura.html">Структура и органы управления образовательной организацией</a>    </li>      <li class="letzte "><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/struktura_i_organi_upravleniya_obrazovatelnoy_organizatsiey/nablyudatelniy_sovet.html">Наблюдательный совет</a>    </li>      </ul>  </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otkritost_i_dostupnost/otkritost_i_dostupnost.html">Документы</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otkritost_i_dostupnost/otkritost_i_dostupnost.html">Открытость и доступность</a>    </li>    </ul>  </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/obrazovanie.html">Образование</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/obrazovatelnie_standarti.html">Образовательные стандарты и требования</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/rukovodstvo.html">Руководство</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/pedagogicheskiy_sostav.html">Педагогический состав</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/materialno_tehnicheskaya_baza.html">Материально-техническое обеспечение и оснащённость образовательного процесса. Доступная среда</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/stipendii_i_inie_vidi_materialnoy_podderzhki.html">Стипендии и меры поддержки обучающихся</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/platnie_obrazovatelnie_uslugi.html">Платные образовательные услуги</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/finansovo_hozyaystvennaya_deyatelnost.html">Финансово-хозяйственная деятельность</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/vakantnie_mesta.html">Вакантные места для приема (перевода) обучающихся</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/mezhdunarodnoe_sotrudnichestvo.html">Международное сотрудничество</a>    </li>        <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/stolovaya.html">Организация питания в образовательной организации</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_o_kolledzhe.html">Отзывы о колледже</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_o_kolledzhe.html">Отзывы о колледже</a>    </li>         <li><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_rabotodateley.html">Отзывы работодателей </a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/svedeniya_ob_obrazovatelnoy_organizatsii/otzivi_o_kolledzhe/otzivi_i_rekomendatsii_obshchestvennih_i_gosudarstvennih_organizatsiy.html">Отзывы и рекомендации общественных и государственных организаций </a>    </li>      </ul>  </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/professionalitet.html" class="m4">Профессионалитет</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/nastavnichestvo.html" class="m5">Наставничество</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/uchebno-proizvodstvennie_ko_34.html" class="m6">Учебно-производственный комплекс</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/uchebno-proizvodstvennie_ko_34.html">Учебно-производственные комплексы</a>    </li>         <li><a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/turfirma_grad.html"> Учебно-производственная туристская фирма «ГРАД»</a>    </li>        <li><a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/uchebno-proizvodstvenniy_ko_58.html"> Учебно-производственный комплекс «Дизайн-студия «ЛеГрад»</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/uchebno-proizvodstvenniy_ko_33/uchebno-proizvodstvenniy_ko_42.html">Учебно-производственный комплекс &quot;ГрадАйТи&quot;</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/abiturientam.html" class="m7">Поступающим</a>     </li>      <li class="active"> <a href="https://ygk.edu.yar.ru/raspisanie.html" class="m8">Расписание </a>     </li>      <li> <a href="https://ygk.edu.yar.ru/otdeleniya/otdeleniya.html" class="m9">Отделения</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/otdeleniya/otdeleniya.html">Отделения</a>    </li>         <li><a href="https://ygk.edu.yar.ru/otdeleniya/arhitekturi_i_reklami.html">Архитектуры и рекламы</a>    </li>        <li><a href="https://ygk.edu.yar.ru/otdeleniya/informatsionnih_tehnologiy.html">Информационных технологий</a>    </li>        <li><a href="https://ygk.edu.yar.ru/otdeleniya/montazhno_mehanicheskoe.html">Эксплуатации инженерных систем и землеустройства</a>    </li>        <li><a href="https://ygk.edu.yar.ru/otdeleniya/stroitelnoe.html">Строительное </a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/otdeleniya/ekonomiki_i_prava.html">Управления и туризма</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/zaochnoe_otdelenie/zaochnoe_otdelenie.html" class="m10">Заочное обучение</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/zaochnoe_otdelenie/zaochnoe_otdelenie.html">Заочное обучение</a>    </li>         <li><a href="https://ygk.edu.yar.ru/zaochnoe_otdelenie/abiturientam.html">Поступающим</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/zaochnoe_otdelenie/novosti_zaochnogo_otdeleniya.html">Новости заочного отделения</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/kafedri/kafedri.html" class="m11">Кафедры</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/kafedri/kafedri.html">Кафедры</a>    </li>         <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_informatsionnih_tehnologiy.html">Кафедра информационных технологий</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/kafedra_obshcheobrazovatelnih_distsiplin.html">Кафедра общеобразовательных дисциплин</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/kafedra_obshcheobrazovatelnih_distsiplin.html">Кафедра общеобразовательных дисциплин</a>    </li>         <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/matematicheskiy_klub_integral.html">Математический клуб &quot;Интеграл&quot;</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/kafedri/kafedra_obshcheobrazovatelnih_distsiplin/ekologicheskiy_klub_ekograd.html">Экологический клуб &quot;Экоград&quot;</a>    </li>      </ul>  </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_fizicheskogo_vospit/kafedra_fizicheskogo_vospitaniya.html">Кафедра физического воспитания</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/kafedri/kafedra_fizicheskogo_vospit/kafedra_fizicheskogo_vospitaniya.html">Кафедра физического воспитания</a>    </li>      <li class="letzte "><a href="https://ygk.edu.yar.ru/kafedri/kafedra_fizicheskogo_vospit/sportivniy_klub/sportivniy_klub.html">Спортивный клуб</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/kafedri/kafedra_fizicheskogo_vospit/sportivniy_klub/sportivniy_klub.html">Спортивный клуб</a>    </li>    </ul>  </li>      </ul>  </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_spetsialnih_stroitelnih_distsiplin.html">Кафедра специальных строительных дисциплин</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra__russkogo_yazika_i_literaturi.html">Кафедра  русского языка и литературы</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_menedzhmenta__turizma_i_inostrannih_yazikov.html">Кафедра менеджмента, туризма и иностранных языков</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_reklami.html">Кафедра рекламы</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_upravleniya_kachestvom_i_gradostroitelnoy_deyatelnosti.html">Кафедра градостроительной деятельности и управления многоквартирными домами</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_inzhenernih_setey_i_bezopasnosti_zhiznedeyatelnosti.html">Кафедра инженерных сетей и безопасности жизнедеятельности</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_arhitekturi.html">Кафедра архитектуры</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_sotsialno_gumanitarnih_distsiplin_i_prava.html">Кафедра социально-гуманитарных дисциплин и права</a>    </li>        <li><a href="https://ygk.edu.yar.ru/kafedri/kafedra_ekonomicheskih_dist_57.html">Кафедра экономических дисциплин и бухгалтерского учета</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/kafedri/kafedra_zheleznodorozhnih_d_36.html">Кафедра юридических дисциплин</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/ob_organizatsii_otdiha_dete_47.html" class="m12">Детский лагерь &quot;ТехникУМ&quot;</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/ns.html">нс</a>    </li>         <li><a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/ob_organizatsii_otdiha_dete_47.html">Об организации отдыха детей и их оздоровления</a>    </li>        <li><a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/deyatelnost.html">Деятельность</a>    </li>        <li><a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/materialno-tehnicheskoe_obe_98.html">Материально-техническое обеспечение и оснащенность организации отдыха детей и их оздоровления</a>    </li>        <li><a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/uslugi__v_tom_chisle_platni_91.html">Услуги, в том числе платные, предоставляемые организации отдыха детей и их оздоровления</a>    </li>        <li><a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/dostupnaya_sreda.html">Доступная среда</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/detskiy_lager_tehnikum/inaya_informatsiya.html">Иная информация</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/innovatsionnaya_deyatelnost.html" class="m13">Проектная и инновационная деятельность</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/innovatsionnaya_deyatelnost.html"> Сетевая модель непрерывного технологического образования</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/innovatsionnaya_deyatelnost.html">Инновационная деятельность</a>    </li>         <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/dokumenti.html">Документы</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/organizatsii_soispolniteli_proekta.html">Организации-соисполнители проекта</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/otchet.html">Отчет</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/meropriyatiya.html">Мероприятия</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/materiali.html">Материалы</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/setevaya_model_neprerivnogo_tehnologicheskogo_obrazovaniya/kontakti.html">Контакты</a>    </li>      </ul>  </li>         <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/regionalnaya_ploshchadka_setevogo_vzaimodeystviya.html">Региональная площадка сетевого взаимодействия Ярославской области</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/rasprostranenie_opita_po_razrabotke_i_realizatsii_dopolnitelnih_obshcheobrazovatelnih_programm_detey_v_raznih_formah.html">Базовая площадка ГАУ ДПО ЯО «Институт развития образования»</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/rasprostranenie_opita_po_razrabotke_i_realizatsii_dopolnitelnih_obshcheobrazovatelnih_programm_detey_v_raznih_formah.html">Распространение опыта по разработке и реализации дополнительных общеобразовательных программ детей в разных формах</a>    </li>         <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/organizatsionno_metodicheskoe_obespechenie_deyatelnosti_setevih_ob_edineniy__sozdavaemih_v_yao.html">Организационно-методическое обеспечение деятельности сетевых объединений, создаваемых в ЯО</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/organizatsionno-metodiches_106.html">Организационно-методическое сопровождение педагогических кадров ПОО к участию в конкурсном движении</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/bazovaya_ploshchadka_gau_dpo_yao_institut_razvitiya_obrazovaniya/1.html">1</a>    </li>      </ul>  </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/smk.html">СМК</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/smk.html">СМК</a>    </li>         <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/struktura_smk.html">Структура СМК</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/missiya__videnie_i_politika.html">Миссия, видение и политика</a>    </li>        <li><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/tseli_v_oblasti_kachestva.html">Цели в области качества</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/innovatsionnaya_deyatelnost/smk/smk__nagradi.html">СМК. Награды</a>    </li>      </ul>  </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/psihologicheskoe_soprovozhdenie/psihologicheskoe_soprovozhdenie.html" class="m14">Психологическое сопровождение</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/psihologicheskoe_soprovozhdenie/psihologicheskoe_soprovozhdenie.html">Психологическое сопровождение</a>    </li>    </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/smi_o_kolledzhe.html" class="m15">СМИ о колледже</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/obuchenie_v_distantsionnom__34.html" class="m16">Обучение с применением дистанционных технологий</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/tsentr_razvitiya_kareri/tsentr_dokolledzhnoy_i_professionalnoy_podgotovki.html" class="m17">Центр развития карьеры</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/tsentr_razvitiya_kareri/tsentr_dokolledzhnoy_i_professionalnoy_podgotovki.html">Профессиональное обучение и дополнительное образование</a>    </li>    </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/trudoustroystvo/trudoustroystvo.html" class="m18">Трудоустройство</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/trudoustroystvo/trudoustroystvo.html">Трудоустройство</a>    </li>         <li><a href="https://ygk.edu.yar.ru/trudoustroystvo/vakansii.html">Вакансии</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/trudoustroystvo/krugliy_stol.html">Круглый стол</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/detskiy_tehnopark_kvantorium/detskiy_tehnopark_kvantorium.html" class="m19">Детский технопарк &quot;Кванториум&quot;</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/dopolnitelnoe_obrazovanie.html">Дополнительное образование</a>    </li>         <li><a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/detskiy_tehnopark_kvantorium/detskiy_tehnopark_kvantorium.html">Детский технопарк &quot;Кванториум&quot;</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/detskiy_tehnopark_kvantorium/detskiy_tehnopark_kvantorium.html">Детский технопарк &quot;Кванториум&quot;</a>    </li>    </ul>  </li>        <li><a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/mobilniy_tehnopark_kvantorium/mob_kvant_main.html">Мобильный технопарк &quot;Кванториум&quot;</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/dopolnitelnoe_obrazovanie/mobilniy_tehnopark_kvantorium/mob_kvant_main.html">Мобильный технопарк &quot;Кванториум&quot;</a>    </li>    </ul>  </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/resources/excursion.html">Виртуальная экскурсия по &quot;Кванториуму&quot;</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/biblioteka/biblioteka.html" class="m20">Библиотека</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/biblioteka/biblioteka.html">Библиотека</a>    </li>         <li><a href="https://ygk.edu.yar.ru/biblioteka/grafik_raboti.html">График работы</a>    </li>        <li><a href="https://ygk.edu.yar.ru/biblioteka/kalendar_pamyatnih_dat.html">Календарь памятных дат</a>    </li>        <li><a href="https://ygk.edu.yar.ru/biblioteka/katalogi_obespechennosti_po_spetsialnostyam.html">Каталоги обеспеченности по специальностям</a>    </li>        <li><a href="https://ygk.edu.yar.ru/biblioteka/novie_postupleniya.html">Новые поступления</a>    </li>        <li><a href="https://ygk.edu.yar.ru/biblioteka/pravila_polzovaniya_bibliotekoy.html">Правила пользования библиотекой </a>    </li>        <li><a href="https://ygk.edu.yar.ru/biblioteka/polozheniya_o_biblioteke.html">Положения о библиотеке </a>    </li>     <li class="letzte "><a href="http://lib.sttec.yar.ru/">Электронный каталог</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/prakticheskoe_obuchenie.html" class="m21">Практическое обучение</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/dopolnitelnie_uslugi.html" class="m22">Другие структурные подразделения</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/dopolnitelnie_uslugi.html">Дополнительные услуги</a>    </li>         <li><a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/informatizatsionniy_tsentr.html">Отдел информационных технологий</a>    </li>        <li><a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/predreysovie_meditsinskie_osmotri.html">Здравпункт</a>    </li>        <li><a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/obshchezhitie.html">Общежитие</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/dr_strukturnie_podrazdeleniya/otdel_zakupok.html">Отдел финансового, правового и кадрового обеспечения</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/resursnie_tsentri/resursnie_tsentri.html" class="m23">Ресурсные центры</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/resursnie_tsentri/resursnie_tsentri.html">Ресурсные центры</a>    </li>         <li><a href="https://ygk.edu.yar.ru/resursnie_tsentri/knauf.html">Ресурсный центр КНАУФ</a>    </li>        <li><a href="https://ygk.edu.yar.ru/resursnie_tsentri/geodesiya.html">Ресурсный центр (геодезия)</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/resursnie_tsentri/mftspk.html">МФЦПК</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/appeals/index.html" class="m24">Обращения граждан</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/appeals/index.html">Нормативные правовые акты</a>    </li>         <li><a href="https://ygk.edu.yar.ru/appeals/personal.html">Личный прием граждан</a>    </li>        <li><a href="https://ygk.edu.yar.ru/appeals/appeals.html">Обращения на сайт</a>    </li>        <li><a href="https://ygk.edu.yar.ru/appeals/written.html">Письменные обращения</a>    </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/appeals/info.html">Информация о рассмотрении обращений</a>    </li>      </ul>  </li>      <li> <a href="https://ygk.edu.yar.ru/obr_kredit.html" class="m25">Образовательный кредит</a>     </li>      <li> <a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsionniy_stend.html" class="m26">Информационный стенд</a>   <ul class="sub_menu">  <li class="erste "><a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsionniy_stend.html">Информационный стенд</a>    </li>         <li><a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsiya_dlya_roditeley.html">Информация для родителей</a>    </li>        <li><a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsionnaya_bezopasnost/normativnoe_regulirovanie.html">Информационная безопасность</a>  <ul class="sub_menu1">  <li class="erste "><a href="https://ygk.edu.yar.ru/informatsionniy_stend/informatsionnaya_bezopasnost/normativnoe_regulirovanie.html">Нормативное регулирование</a>    </li>    </ul>  </li>     <li class="letzte "><a href="https://ygk.edu.yar.ru/informatsionniy_stend/vnimanie__zdorove.html">«ВНИМАНИЕ, ЗДОРОВЬЕ»</a>    </li>      </ul>  </li>    <li class="last 0"> <a href="https://www.edu.yar.ru/russian/org/schools/index.html" class="m27">Другие организации</a>     </li>     </ul>
+		</nav>
+	
+		<article><div class="flex-block-wrapper"><div id = 'block11' class='flex-100'><table>
+	<tbody>
+		<tr>
+			<td width="100%">Расписание звонков</td>
+		</tr>
+	</tbody>
+</table>
+
+<table border="0" cellpadding="1" cellspacing="1" style="width:750px">
+	<tbody>
+		<tr>
+			<td style="width:32px"><img alt src="icons/pdf_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35.jpg" style="height:35px; width:35px"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/zvonki/raspisanie_zvonkov_korpus_-_a__b__v__m.PDF">Расписание звонков - корпус А, Б, В, М</a></td>
+		</tr>
+		<tr>
+			<td style="width:32px"><img alt src="icons/pdf_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35.jpg" style="height:35px; width:35px"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/zvonki/raspisanie_zvonkov_korpus_-_t__o.PDF">Расписание звонков - корпус Т, О</a></td>
+		</tr>
+		<tr>
+			<td style="width:32px"><img alt src="icons/pdf_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35.jpg" style="height:35px; width:35px"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/zvonki/raspisanie_zvonkov_korpus_-_f.PDF">Расписание звонков - корпус Ф</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<table border="0" cellpadding="1" cellspacing="1" style="width:750px">
+	<tbody>
+		<tr>
+			<td style="width:32px"><img alt src="icons/pdf_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35_w35_h35.jpg" style="height:35px; width:35px"></td>
+			<td>&nbsp;<a href="pages/rasp/25-26/prikaz_o_reglamente_uchebnih_zanyatiy_25.pdf">Приказ о регламенте учебных занятий</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<table border="0" cellpadding="1" cellspacing="1" style="width:600px">
+	<tbody>
+		<tr>
+			<td width="70">
+			<p style="align-items:center; display:flex"><img alt src="../icons/rasp/changes.png"><a href="#">Изменения в расписании</a></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table border="0" cellpadding="1" cellspacing="0">
+	<tbody>
+		<tr>
+			<td><img src="../icons/folder_link.png"></td>
+			<td><a href="https://menu.sttec.yar.ru/timetable/rasp_first.html">Первая смена</a></td>
+		</tr>
+		<tr>
+			<td><img src="../icons/folder_link.png"></td>
+			<td><a href="https://menu.sttec.yar.ru/timetable/rasp_second.html">Вторая смена</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="align-items:center; display:flex"><img alt src="../icons/rasp/rasp.png"> <a href="#">Расписание</a></p>
+
+<table border="0" cellpadding="1" cellspacing="0">
+	<tbody>
+		<tr>
+			<td><img alt src="icons/xls.jpg"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/oar.xlsx">ОАР 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt src="icons/xls.jpg"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/oit_1sem.xlsx">ОИТ 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/xls.jpg" alt="icons/xls.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/ort.xlsx">ОРТ 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/xls.jpg" alt="icons/xls.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/out.xlsx">ОУТ 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/xls.jpg" alt="icons/xls.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/oeis.xlsx">ОЭИС 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/xls.jpg" alt="icons/xls.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/so.xlsx">СО 1сем</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="align-items:center; display:flex"><img alt data-src="../icons/rasp/rasp.png" alt="../icons/rasp/rasp.png" loading="lazy"> <a href="#">Расписание учебных практик</a></p>
+
+<table>
+	<tbody>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/sd2-21.docx">Практика СД2-21</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/zm1-31_up05.docx">ЗМ1-31 УП05</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/zm1-33_up05.docx">ЗМ1-33 УП05</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/ar1-41_geod_p_gr_1.docx">АР1-41 Геод.п.гр.1</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/ar1-41_geod_p_gr_2.docx">АР1-41 Геод.п.гр.2</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/ar1-42_geod_pr.docx">АР1-42 Геод.пр</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/ms1-31_up02.doc">МС1-31 УП02</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/zm1-21_topograf.docx">ЗМ1-21 топограф</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/st1-41_up_01_02_i_up_01_03.docx">СТ1-41 УП 01.02 и УП 01.03</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/tt1-31_up_05.docx">ТТ1-31 УП 05</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/tt1-31_up_06.docx">ТТ1-31 УП 06</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/zm1-23_topograf.docx">ЗМ1-23 топограф</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/zm1-41_up_04.docx">ЗМ1-41 УП 04</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/ms1-31_up03.doc">МС1-31 УП 03</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/st1-43_st1-44_up.docx">СТ1-43 СТ 1-44 УП</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/tt1-41.docx">ТТ1-41</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/zm1-43_up_04.docx">ЗМ1-43 УП 04</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/ud1-31_up_03.doc">УД1-31 УП 03</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/st1-45_.doc">СТ1-45</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/di1-41_up_02_02.docx">ДИ1-41 УП 02.02</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/di1-43_up_02_02.docx">ДИ1-43 УП 02.02</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/di1-21_up_05.docx">ДИ1-21 УП 05</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/ar1-31_ned_arh_proekt_.docx">АР1-31 Нед.арх.проект</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/di1-23_up_05.docx">ДИ1-23 УП 05</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/di1-45_up_02_02.docx">ДИ1-45 УП 02.02</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/sd2-21_up_05.docx">СД2-21 УП 05</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/uchebnie_praktiki/sd2-31_up06.docx">СД2-31 УП06</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<table border="0" cellpadding="1" cellspacing="0">
+	<tbody>
+	</tbody>
+</table>
+
+<p style="align-items:center; display:flex"><img alt data-src="../icons/rasp/rasp.png" alt="../icons/rasp/rasp.png" loading="lazy"> <a href="#">Расписание государственной итоговой аттестации</a></p>
+
+<table border="0" cellpadding="1" cellspacing="1">
+	<tbody>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="align-items:center; display:flex"><img alt data-src="../icons/rasp/rasp.png" alt="../icons/rasp/rasp.png" loading="lazy"> <a href="#">Расписание промежуточной аттестации в форме экзамена – расписание консультаций и экзаменов</a></p>
+
+<table border="0" cellpadding="3" cellspacing="0">
+	<tbody>
+		<tr>
+			<td colspan="2" rowspan="1"><strong><em>ОИТ</em></strong></td>
+			<td colspan="2" rowspan="1"><em><strong>ОАР</strong></em></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/is1-41_is1-45.docx">ИС1-41 ИС1-45</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oar/rk1-31_rk1-33_-_1_sem.docx">РК1-31 РК1-33 - 1 сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/is1-35.docx">ИС1-35</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oar/ar1-41_1sem.docx">АР1-41 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/ib1-31_1sem.docx">ИБ1-31 1сем</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oar/ar1-42_1sem.docx">АР1-42 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/sa1-21_1sem.docx">СА1-21 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/is1-31__is1-33.docx">ИС1-31 ИС1-33</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/sa1-31_0.docx">СА1-31</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/ib1-21_1sem.docx">ИБ1-21 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/is1-43.docx">ИС1-43</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oit/sa1-41.docx">СА1-41</a></td>
+		</tr>
+		<tr>
+			<td colspan="2" rowspan="1"><strong><em>СО</em></strong></td>
+			<td colspan="2" rowspan="1"><strong><em>ОЭИС</em></strong></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/so/sd2-31.docx">СД2-31</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/oeis/ms1-21.docx">МС1-21</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/so/sd2-21_1sem.docx">СД2-21 1сем</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/oeis/ud1-31__1sem.docx">УД1-31 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/so/st_3k_1sem.docx">СТ 3к 1сем</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/oeis/ud1-21_1sem.docx">УД1-21 1сем</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/so/1_kurs_so_1sem.docx">1 курс СО 1сем</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/so/st1-21_i_st1-23_1sem.docx">СТ1-21 и СТ1-23,1сем</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/so/st1-25_i_st1-27_1sem.docx">СТ1-25 и СТ1-27,1сем</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td colspan="2" rowspan="1"><strong><em>ОУТ</em></strong></td>
+			<td colspan="2" rowspan="1"><em><strong>ОРТ</strong></em></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/out/tu1-31_1_semestr_0.docx">ТУ1-31 1 семестр</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="pages/rasp/26-27/promezhutochnaya_attestatsiya/ort/6_iks.docx">6 ИКС</a></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/out/tu1-21_1_semestr.docx">ТУ1-21 1 семестр</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/out/ek1-21_1_semestr.docx">ЭК1-21_1 семестр</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/out/4_kurs_yus.docx">4 курс ЮС</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/out/3_kurs_yur__0.docx">3 курс ЮР</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/out/2_kurs__yur_2-11_1_semestr_0.docx">2 курс, ЮР 2-11 1 семестр</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/promezhutochnaya_attestatsiya/out/1_kurs_1_semestr.docx">1 курс 1 семестр</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="align-items:center; display:flex"><img alt data-src="../icons/rasp/rasp.png" alt="../icons/rasp/rasp.png" loading="lazy"> <a href="#">Расписание консультаций и квалификационных экзаменов по профессиональным модулям</a></p>
+
+<table border="0" cellpadding="1" cellspacing="1">
+	<tbody>
+		<tr>
+			<td colspan="2" rowspan="1"><strong><em>ОИТ</em></strong></td>
+			<td colspan="2" rowspan="1"><em><strong>ОАР</strong></em></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oit/sa1-41_1cem_modul.docx">СА1-41 1cем модуль</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oit/sa1-31_1sem_modul.docx">СА1-31 1сем модуль</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oit/is_4k_modul_1sem.docx">ИС 4к модуль 1сем</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oit/is_3kur_1cem_modul__1_.docx">ИС 3кур 1cем модуль</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oit/is_3kur_1cem_modul.docx">ИС 3кур 1cем модуль</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oit/ib1-31_1cem_modul__1_.docx">ИБ1-31 1cем модуль</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oit/ib1-31_1cem_modul.docx">ИБ1-31 1cем модуль</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td colspan="2" rowspan="1"><strong><em>СО</em></strong></td>
+			<td colspan="2" rowspan="1"><strong><em>ОЭИС</em></strong></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/so/sd2-31__pm.docx">СД2-31 ПМ</a></td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oeis/ms1-31.docx">МС1-31</a></td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oeis/ms1-31_pm.docx">МС1-31 ПМ</a></td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oeis/ms1-21_pm.docx">МС1-21 ПМ</a></td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oeis/tt1-31_pm.docx">ТТ1-31 ПМ</a></td>
+		</tr>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/oeis/tt1-41_pm.docx">ТТ1-41 ПМ</a></td>
+		</tr>
+		<tr>
+			<td colspan="2" rowspan="1"><strong><em>ОУТ</em></strong></td>
+			<td colspan="2" rowspan="1"><em><strong>ОРТ</strong></em></td>
+		</tr>
+		<tr>
+			<td><img alt data-src="icons/doc.jpg" alt="icons/doc.jpg" loading="lazy"></td>
+			<td>&nbsp;<a href="/pages/rasp/26-27/raspisanie_konsultatsiy/out/ek1-31.docx">ЭК1-31</a></td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="align-items:center; display:flex"><img alt data-src="../icons/rasp/rasp.png" alt="../icons/rasp/rasp.png" loading="lazy"> <a href="#">Расписание консультаций и демонстрационного экзамена по компетенциям</a></p>
+
+<table border="0" cellpadding="3" cellspacing="0">
+	<tbody>
+		<tr>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+
+<p><!--<table class="contentpaneopen" width="100%">
+	<tbody>
+		<tr>
+			<td colspan="2" valign="top">
+			<div align="center">Изменения в расписании на завтра (.beta)</div>
+
+			<div align="center">
+			<table background="images/stories/raspisanie/chisznam.jpg" border="0" cellpadding="0" cellspacing="0" height="38" width="564">
+				<tbody>
+					<tr>
+						<td bgcolor="#f3ab5c">
+						<div align="center"><a  data-cke-saved-href="http://ftp.sttec.yar.ru/pub/timetable/rasp_first.html" href="http://ftp.sttec.yar.ru/pub/timetable/rasp_first.html">Первая смена</a></div>
+						</td>
+					</tr>
+					<tr>
+						<td bgcolor="#8fb1cd">
+						<div align="center"><a  data-cke-saved-href="http://ftp.sttec.yar.ru/pub/timetable/rasp_second.html" href="http://ftp.sttec.yar.ru/pub/timetable/rasp_second.html">Вторая смена</a></div>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+
+			<div align="center">&nbsp;</div>
+
+			<div style="text-align: left">
+			<table align="center" border="0">
+				<tbody>
+					<tr>
+						<td>&nbsp;<img alt="" id="previewImg"  data-cke-saved-data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" style="font-family: Verdana,Arial; border-width: 0px; border-style: solid; float: right;" /></td>
+						<td>&nbsp;<a  data-cke-saved-href="pages/rasp/16_17/1_kurs.xlsx" href="pages/rasp/16_17/1_kurs.xlsx" style="font-family: arial; text-align: -webkit-right">Первый курс</a></td>
+					</tr>
+					<tr>
+						<td><img alt="" id="previewImg"  data-cke-saved-data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" style="font-family: Verdana,Arial; border-width: 0px; border-style: solid; float: right;" />&nbsp;</td>
+						<td>&nbsp;<a  data-cke-saved-href="pages/rasp/16_17/oar.xlsx" href="pages/rasp/16_17/oar.xlsx" style="font-family: arial; text-align: -webkit-right">Расписание ОАР</a></td>
+					</tr>
+					<tr>
+						<td><img alt="" id="previewImg"  data-cke-saved-data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" style="font-family: Verdana,Arial; border-width: 0px; border-style: solid; float: right;" /></td>
+						<td>&nbsp;<a  data-cke-saved-href="pages/rasp/16_17/oitup.xlsx" href="pages/rasp/16_17/oitup.xlsx" style="font-family: arial; text-align: -webkit-center">Расписание ОИТУП</a><span style="font-family: arial; font-size: 14px; text-align: -webkit-center">&nbsp;</span></td>
+					</tr>
+					<tr>
+						<td><img alt="" id="previewImg"  data-cke-saved-data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" style="font-family: Verdana,Arial; border-width: 0px; border-style: solid; float: right;" /></td>
+						<td>&nbsp;<a  data-cke-saved-href="pages/rasp/16_17/so.xlsx" href="pages/rasp/16_17/so.xlsx" style="font-family: arial; text-align: -webkit-center">Расписание СО</a><span style="font-family: arial; font-size: 14px; text-align: -webkit-center">&nbsp;</span></td>
+					</tr>
+					<tr>
+						<td>&nbsp;<img alt="" id="previewImg"  data-cke-saved-data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" data-src="images/icons/xls.jpg" alt="images/icons/xls.jpg" loading="lazy" style="font-family: Verdana,Arial; border-width: 0px; border-style: solid; float: right;" /></td>
+						<td>&nbsp;<a  data-cke-saved-href="pages/rasp/16_17/mmo.xlsx" href="pages/rasp/16_17/mmo.xlsx">Расписание ММО</a></td>
+					</tr>
+					<tr>
+						<td>&nbsp;<a  data-cke-saved-href="images/stories/raspisanie/bell.pdf" href="images/stories/raspisanie/bell.pdf" style="text-align: -webkit-center" target="_top"><img alt="doc"  data-cke-saved-data-src="images/icons/doc.jpg" alt="images/icons/doc.jpg" loading="lazy" data-src="images/icons/doc_w32_h32.jpg" alt="images/icons/doc_w32_h32.jpg" loading="lazy" style="border-width: 0px; border-style: solid; margin: 0px; float: right; width: 32px; height: 32px;" title="doc" /></a></td>
+						<td>&nbsp;<a  data-cke-saved-href="pages/rasp/16_17/zvon_2016_2017.docx" href="pages/rasp/16_17/zvon_2016_2017.docx" style="text-align: -webkit-center" target="_top">Расписание звонков</a></td>
+					</tr>
+					<tr>
+						<td>&nbsp;<a  data-cke-saved-href="images/stories/raspisanie/bell.pdf" href="images/stories/raspisanie/bell.pdf" style="text-align: -webkit-center" target="_top"><img alt="doc"  data-cke-saved-data-src="images/icons/doc.jpg" alt="images/icons/doc.jpg" loading="lazy" data-src="images/icons/doc_w32_h32.jpg" alt="images/icons/doc_w32_h32.jpg" loading="lazy" style="border-width: 0px; border-style: solid; margin: 0px; float: right; width: 32px; height: 32px;" title="doc" /></a></td>
+						<td>&nbsp;<a  data-cke-saved-href="pages/rasp/bell_t.docx" href="pages/rasp/bell_t.docx" style="text-align: -webkit-center" target="_top">Расписание звонков Т корпус</a></td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+			</td>
+		</tr>
+	</tbody>
+</table>
+--></p>
+</div></div></article>
+		</div>
+	</div>
+
+	<footer>
+		<div class=footer-content><!-- codeblocks?type=2&template=bottom, 0.0008sec --></div>
+		<div class=main-links>
+			<!-- menu?minlevel=0&maxlevel=0&class=main-links&filter=maxweight, 0.0055sec --> <ul class="main-links">  </ul>
+	        <div class=share><div class=yashare-auto-init data-yashareL10n=ru data-yashareType=none data-yashareQuickServices=facebook,vkontakte,gplus,twitter,lj></div></div>
+		</div>
+		<div class=copyright style=color:orange><p>&copy; ГУ ЯО "Центр телекоммуникаций и информационных систем в образовании", 1996 - 2017</p></div>
+	</footer>
+
+    <script type=text/javascript src="https://ygk.edu.yar.ru/templates/personal.bak/js/script.js"></script>
+</body>
+</html>
+<!-- time: 0.0832sec;
+template: template.html
+name: personal.bak
+v: 2
+ -->

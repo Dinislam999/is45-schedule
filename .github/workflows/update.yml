@@ -1,0 +1,55 @@
+name: Обновление расписания
+
+on:
+  schedule:
+    # раз в 15 минут; GitHub может сдвигать запуск на несколько минут
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "parser/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-schedule
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: parser/package-lock.json
+
+      - name: Установить зависимости парсера
+        run: npm ci --prefix parser
+
+      - name: Тесты парсера
+        run: npm test --prefix parser
+
+      - name: Обновить data.json
+        run: node parser/parse.mjs --output data.json --state parser/state.json
+
+      - name: Heartbeat (чтобы GitHub не отключал cron)
+        run: echo "$(date -u +%F)" > .heartbeat
+
+      - name: Закоммитить изменения
+        run: |
+          git config user.name "schedule-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json parser/state.json .heartbeat
+          if ! git diff --cached --quiet; then
+            git commit -m "Update schedule"
+            git push
+          fi

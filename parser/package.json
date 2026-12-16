@@ -1,0 +1,14 @@
+{
+  "name": "is45-schedule-parser",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Парсер расписания ИС1-45 (ЯГК) и замен -> data.json для виджета Scriptable",
+  "scripts": {
+    "parse": "node parse.mjs",
+    "test": "node --test test/parse.test.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

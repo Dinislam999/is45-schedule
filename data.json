@@ -5,92 +5,6 @@
     "type": "denominator"
   },
   "days": {
-    "2026-12-17": {
-      "weekday": 4,
-      "name": "Четверг",
-      "week_type": "denominator",
-      "has_changes": false,
-      "pairs": [
-        {
-          "n": 3,
-          "start": "13:20",
-          "end": "14:50",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.03.02 Управление проектами",
-              "teacher": "Панасюк А.Д.",
-              "room": "Б309",
-              "subgroup": "п/гр2"
-            }
-          ]
-        },
-        {
-          "n": 4,
-          "start": "15:05",
-          "end": "16:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.02 Разработка кода ИС КП",
-              "teacher": "Васильенко М.О.",
-              "room": "Б407",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.05.02 Разработка кода ИС КП",
-              "teacher": "Панасюк А.Д.",
-              "room": "Б406",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 5,
-          "start": "17:05",
-          "end": "18:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.03 Тестирование ИС",
-              "teacher": "Вакансия",
-              "room": "Б407",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.05.03 Тестирование ИС",
-              "teacher": "Юров А.А.",
-              "room": "Б407",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 6,
-          "start": "18:45",
-          "end": "19:55",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.03 Тестирование ИС",
-              "teacher": "Вакансия",
-              "room": "Б407",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.05.03 Тестирование ИС",
-              "teacher": "Юров А.А.",
-              "room": "Б407",
-              "subgroup": null
-            }
-          ]
-        }
-      ]
-    },
     "2026-12-18": {
       "weekday": 5,
       "name": "Пятница",
@@ -994,7 +908,72 @@
           ]
         }
       ]
+    },
+    "2027-01-02": {
+      "weekday": 6,
+      "name": "Суббота",
+      "week_type": "denominator",
+      "has_changes": false,
+      "pairs": [
+        {
+          "n": 1,
+          "start": "09:20",
+          "end": "10:50",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "УП 03 Учебная практика",
+              "teacher": "Панасюк А.Д.",
+              "room": "ДОТ",
+              "subgroup": null
+            },
+            {
+              "subject": "УП 03 Учебная практика",
+              "teacher": "Васильченко М.О.",
+              "room": "ДОТ",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "start": "11:00",
+          "end": "12:30",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.05.02 Разработка кода ИС",
+              "teacher": "Васильченко М.О.",
+              "room": "ДОТ",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.05.02 Разработка кода ИС",
+              "teacher": "Панасюк А.Д.",
+              "room": "ДОТ",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "start": "13:20",
+          "end": "14:50",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.05.02 Разработка кода ИС п/гр",
+              "teacher": "Панасюк А.Д.",
+              "room": "ДОТ",
+              "subgroup": null
+            }
+          ]
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-18T15:00:44.317Z"
+  "generated_at": "2026-12-18T23:05:56.395Z"
 }

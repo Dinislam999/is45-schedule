@@ -1,8 +1,8 @@
 {
   "group": "ИС1-45",
   "anchor": {
-    "date": "2026-12-19",
-    "type": "denominator"
+    "date": "2026-12-21",
+    "type": "numerator"
   },
   "days": {
     "2026-12-18": {
@@ -975,5 +975,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T23:05:56.395Z"
+  "generated_at": "2026-12-19T13:41:23.706Z"
 }

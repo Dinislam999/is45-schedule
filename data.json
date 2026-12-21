@@ -5,71 +5,6 @@
     "type": "numerator"
   },
   "days": {
-    "2026-12-19": {
-      "weekday": 6,
-      "name": "Суббота",
-      "week_type": "denominator",
-      "has_changes": false,
-      "pairs": [
-        {
-          "n": 1,
-          "start": "09:20",
-          "end": "10:50",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "УП 03 Учебная практика",
-              "teacher": "Панасюк А.Д.",
-              "room": "ДОТ",
-              "subgroup": null
-            },
-            {
-              "subject": "УП 03 Учебная практика",
-              "teacher": "Васильченко М.О.",
-              "room": "ДОТ",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "start": "11:00",
-          "end": "12:30",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.02 Разработка кода ИС",
-              "teacher": "Васильченко М.О.",
-              "room": "ДОТ",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.05.02 Разработка кода ИС",
-              "teacher": "Панасюк А.Д.",
-              "room": "ДОТ",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "start": "13:20",
-          "end": "14:50",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.02 Разработка кода ИС п/гр",
-              "teacher": "Панасюк А.Д.",
-              "room": "ДОТ",
-              "subgroup": null
-            }
-          ]
-        }
-      ]
-    },
     "2026-12-20": {
       "weekday": 0,
       "name": "Воскресенье",
@@ -921,7 +856,66 @@
       "week_type": "denominator",
       "has_changes": false,
       "pairs": []
+    },
+    "2027-01-04": {
+      "weekday": 1,
+      "name": "Понедельник",
+      "week_type": "numerator",
+      "has_changes": false,
+      "pairs": [
+        {
+          "n": 4,
+          "start": "15:05",
+          "end": "16:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.05.02 Разработка кода ИС",
+              "teacher": "Васильченко М.О.",
+              "room": "Б301",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.05.02 Разработка кода ИС",
+              "teacher": "Панасюк А.Д.",
+              "room": "Б309",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "start": "17:05",
+          "end": "18:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "Физическая культура",
+              "teacher": "Куликова А.А.",
+              "room": "Сп.зал",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "start": "18:45",
+          "end": "19:55",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.05.03 Тестирование ИС",
+              "teacher": "Юров А.А.",
+              "room": "Б301",
+              "subgroup": null
+            }
+          ]
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-19T23:30:08.089Z"
+  "generated_at": "2026-12-21T00:50:29.221Z"
 }

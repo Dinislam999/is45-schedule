@@ -5,65 +5,6 @@
     "type": "numerator"
   },
   "days": {
-    "2026-12-21": {
-      "weekday": 1,
-      "name": "Понедельник",
-      "week_type": "numerator",
-      "has_changes": false,
-      "pairs": [
-        {
-          "n": 4,
-          "start": "15:05",
-          "end": "16:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.02 Разработка кода ИС",
-              "teacher": "Васильченко М.О.",
-              "room": "Б301",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.05.02 Разработка кода ИС",
-              "teacher": "Панасюк А.Д.",
-              "room": "Б309",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 5,
-          "start": "17:05",
-          "end": "18:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "Физическая культура",
-              "teacher": "Куликова А.А.",
-              "room": "Сп.зал",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 6,
-          "start": "18:45",
-          "end": "19:55",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.03 Тестирование ИС",
-              "teacher": "Юров А.А.",
-              "room": "Б301",
-              "subgroup": null
-            }
-          ]
-        }
-      ]
-    },
     "2026-12-22": {
       "weekday": 2,
       "name": "Вторник",
@@ -994,7 +935,78 @@
           ]
         }
       ]
+    },
+    "2027-01-06": {
+      "weekday": 3,
+      "name": "Среда",
+      "week_type": "numerator",
+      "has_changes": false,
+      "pairs": [
+        {
+          "n": 2,
+          "start": "11:00",
+          "end": "12:30",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.09.03 Обеспечение безопасности веб-приложений",
+              "teacher": "Кувшинова В.А.",
+              "room": "Б302",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.09.03 Обеспечение безопасности веб-приложений",
+              "teacher": "Гудкова А.Л.",
+              "room": "Б301",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "start": "13:20",
+          "end": "14:50",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "УП 05 Учебная практика",
+              "teacher": "Васильченко М.О.",
+              "room": "Б305",
+              "subgroup": null
+            },
+            {
+              "subject": "УП 05 Учебная практика",
+              "teacher": "Юров А.А.",
+              "room": "Б308",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "start": "15:05",
+          "end": "16:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "УП 03 Учебная практика",
+              "teacher": "Панасюк А.Д.",
+              "room": "Б301",
+              "subgroup": null
+            },
+            {
+              "subject": "УП 03 Учебная практика",
+              "teacher": "Васильченко М.О.",
+              "room": "Б308",
+              "subgroup": null
+            }
+          ]
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-22T10:48:57.035Z"
+  "generated_at": "2026-12-23T02:54:53.852Z"
 }

@@ -5,13 +5,6 @@
     "type": "numerator"
   },
   "days": {
-    "2026-12-27": {
-      "weekday": 0,
-      "name": "Воскресенье",
-      "week_type": "numerator",
-      "has_changes": false,
-      "pairs": []
-    },
     "2026-12-28": {
       "weekday": 1,
       "name": "Понедельник",
@@ -900,7 +893,93 @@
           ]
         }
       ]
+    },
+    "2027-01-12": {
+      "weekday": 2,
+      "name": "Вторник",
+      "week_type": "denominator",
+      "has_changes": false,
+      "pairs": [
+        {
+          "n": 3,
+          "start": "13:20",
+          "end": "14:50",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.03.02 Управление проектами",
+              "teacher": "Байдина Ю.А",
+              "room": "ДОТ",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.03.02 Управление проектами",
+              "teacher": "Панасюк А.Д.",
+              "room": "ДОТ",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "start": "15:05",
+          "end": "16:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "УП 05 Учебная практика",
+              "teacher": "Васильченко М.О. / Юров А.А.",
+              "room": "",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "start": "17:05",
+          "end": "18:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "Иностранный язык",
+              "teacher": "Зубковская А.Е.",
+              "room": "ДОТ",
+              "subgroup": null
+            },
+            {
+              "subject": "Иностранный язык",
+              "teacher": "Загородних Е.С.",
+              "room": "ДОТ",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "start": "18:45",
+          "end": "19:55",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.09.03 Обеспечение безопасности веб-приложений",
+              "teacher": "Кувшинова В.А.",
+              "room": "ДОТ",
+              "subgroup": null
+            },
+            {
+              "subject": "МДК.09.03 Обеспечение безопасности веб-приложений",
+              "teacher": "Гудкова А.Л.",
+              "room": "ДОТ",
+              "subgroup": null
+            }
+          ]
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-27T23:01:59.486Z"
+  "generated_at": "2026-12-28T21:08:08.428Z"
 }

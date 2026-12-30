@@ -5,50 +5,6 @@
     "type": "numerator"
   },
   "days": {
-    "2026-12-28": {
-      "weekday": 1,
-      "name": "Понедельник",
-      "week_type": "denominator",
-      "has_changes": false,
-      "pairs": [
-        {
-          "n": 4,
-          "start": "15:05",
-          "end": "16:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "МДК.05.03 Тестирование ИС",
-              "teacher": "Юров А.А.",
-              "room": "Б301",
-              "subgroup": null
-            },
-            {
-              "subject": "МДК.05.03 Тестирование ИС",
-              "teacher": "Вакансия",
-              "room": "Б301",
-              "subgroup": null
-            }
-          ]
-        },
-        {
-          "n": 5,
-          "start": "17:05",
-          "end": "18:35",
-          "cancelled": false,
-          "reason": null,
-          "entries": [
-            {
-              "subject": "Физическая культура",
-              "teacher": "Куликова А.А.",
-              "room": "Сп.зал",
-              "subgroup": null
-            }
-          ]
-        }
-      ]
-    },
     "2026-12-29": {
       "weekday": 2,
       "name": "Вторник",
@@ -979,7 +935,87 @@
           ]
         }
       ]
+    },
+    "2027-01-13": {
+      "weekday": 3,
+      "name": "Среда",
+      "week_type": "denominator",
+      "has_changes": false,
+      "pairs": [
+        {
+          "n": 2,
+          "start": "11:00",
+          "end": "12:30",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.09.03 Обеспечение безопасности веб-приложений",
+              "teacher": "Кувшинова В.А.",
+              "room": "Б302",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "start": "13:20",
+          "end": "14:50",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "УП 05 Учебная практика",
+              "teacher": "Васильченко М.О.",
+              "room": "Б305",
+              "subgroup": null
+            },
+            {
+              "subject": "УП 05 Учебная практика",
+              "teacher": "Юров А.А.",
+              "room": "Б308",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "start": "15:05",
+          "end": "16:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "УП 03 Учебная практика",
+              "teacher": "Панасюк А.Д.",
+              "room": "Б301",
+              "subgroup": null
+            },
+            {
+              "subject": "УП 03 Учебная практика",
+              "teacher": "Васильченко М.О.",
+              "room": "Б308",
+              "subgroup": null
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "start": "17:05",
+          "end": "18:35",
+          "cancelled": false,
+          "reason": null,
+          "entries": [
+            {
+              "subject": "МДК.03.02 Управление проектами",
+              "teacher": "Байдина Ю.А.",
+              "room": "Б308",
+              "subgroup": "п/гр1"
+            }
+          ]
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-28T21:08:08.428Z"
+  "generated_at": "2026-12-30T00:31:12.830Z"
 }
